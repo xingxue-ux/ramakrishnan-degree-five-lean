@@ -5,6 +5,8 @@
 
 这是 [ramakrishnan-degree-five](https://github.com/xingxue-ux) 目标的 Lean 工程：以五度 Ramakrishnan 猜想为长期方向，先在本机装好 Lean 4.34.1 + Mathlib v4.34.1，并把三次对数（\(\mathrm{Li}_3\)，\(K_5\) 权重）张量层的**无条件代数结果**形式化、通过 Lean 内核检验。
 
+> **2026-12-29 更新：五度 Ramakrishnan 的论文级证明已另文发表：[degree-five-ramakrishnan-proof](https://github.com/xingxue-ux/degree-five-ramakrishnan-proof)。该证明以 Goel 的 2026-12-22 混合 Tate 周期猜想定理（`thm:main-gpc` / `cor:ext-indep`）为黑箱，是数学论文级归约，不是本 Lean 仓库的机器核验证明。**
+
 > **明确的范围声明：本仓库没有证明五度 Ramakrishnan 猜想。** 没有定义 \(K_5\)、Beilinson 调节子、高次 Bloch 群，也没有形式化任何解析对数值或 (O)、(R) 假设。已形式化的是该问题最表层（张量代数层）的无条件命题，以及一个把 (O)、(R) 下秩定理作为假设的**条件性接口**。详见 [docs/STATUS.md](docs/STATUS.md)。
 
 ---
