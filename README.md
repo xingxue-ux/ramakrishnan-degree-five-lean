@@ -57,6 +57,8 @@ def TrilogRankLaw (B Ω : Type*) [Field B] [Field Ω] [Algebra B Ω] (z : ℚ �
 'RamakrishnanDegreeFive.signed_odd_primes_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RamakrishnanDegreeFive.signed_odd_primes_algebraicIndependent_of_rankLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RamakrishnanDegreeFive.algebraicDependent_of_proportional_rankLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamakrishnanDegreeFive.linearMap_injective_of_transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamakrishnanDegreeFive.injective_of_submodule_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 无 `sorry`，无 `native_decide`，无额外公理。
@@ -73,6 +75,7 @@ def TrilogRankLaw (B Ω : Type*) [Field B] [Field Ω] [Algebra B Ω] (z : ℚ �
 | `RamakrishnanDegreeFive/Classes.lean` | 两个例外秩 1 类 \(C_3\)、\(C_2\) 的全部比例恒等式 |
 | `RamakrishnanDegreeFive/SignedPrimes.lean` | 带符号奇素数族的张量线性无关定理 |
 | `RamakrishnanDegreeFive/TargetStatement.lean` | `TrilogRankLaw` 条件性接口及两条条件推论 |
+| `RamakrishnanDegreeFive/ReductionLogic.lean` | 论文级证明抽象归约逻辑的两条无条件线性代数引理：`linearMap_injective_of_transcendental`、`injective_of_submodule_cover` |
 | `RamakrishnanDegreeFive/Main.lean` | 导入全部模块并打印公理审计 |
 | `scripts/verify_lean.ps1` | 本机（无 git 网络）下的完整重编译脚本 |
 | `docs/STATUS.md` | 文献复核、五度 Ramakrishnan 所需内容、已做/未做与障碍 |

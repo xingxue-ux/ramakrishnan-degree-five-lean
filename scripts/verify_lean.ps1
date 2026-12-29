@@ -26,7 +26,7 @@ if (-not (Test-Path $MathlibDir)) {
 $libdir = Join-Path $MathlibDir ".lake\build\lib\lean\RamakrishnanDegreeFive"
 New-Item -ItemType Directory -Path $libdir -Force | Out-Null
 
-$modules = @("Core", "BasicTheorems", "SmallSupport", "VpEval", "GeneratedEval", "Classes", "SignedPrimes", "TargetStatement")
+$modules = @("Core", "BasicTheorems", "SmallSupport", "VpEval", "GeneratedEval", "Classes", "SignedPrimes", "TargetStatement", "ReductionLogic")
 
 Push-Location $MathlibDir
 try {
